@@ -1,0 +1,7 @@
+2026-03-19 17:33:00,251 - INFO - 数据库初始化完成
+INFO:     Will watch for changes in these directories: ['/Users/cy27/Documents/毕业设计/苏城/Projec/sentiment_analysis_backend']
+ERROR:    [Errno 48] Address already in use
+============================================================
+情感舆论分析API服务
+启动时间: 2026-03-19 17:33:00
+============================================================
